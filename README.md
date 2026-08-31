@@ -20,6 +20,8 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 
 🛡️ Certificate: 
 - Python Specialization in Cybersecurity
+- Microsoft Data Analysis with SQL, Excel & Power BI Specialization
+- Advanced Python Scripting for Cybersecurity Specialization
 
 🖥️ Game Jams I worked on:
 - "Łosoś 2024" (48h), Game Title: "The Library" 
@@ -44,6 +46,8 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 ## ⚙️ Tech Stack & Tools
 
 ### 💻 Programming Languages
+
+![SQL](https://img.shields.io/badge/C++-purple?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge)
 
