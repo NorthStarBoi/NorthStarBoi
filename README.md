@@ -47,7 +47,7 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 
 ### 💻 Programming Languages
 
-![SQL](https://img.shields.io/badge/C++-purple?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-purple?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge)
 
