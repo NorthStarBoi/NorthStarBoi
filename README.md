@@ -16,7 +16,7 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 💡 Interests:
 - Cybersecurity and it's workflow in today's world of technology
 - Game Dev
-- 3D modeling/animation and stylized enviornment
+- 3D modeling/animation and stylized environment
 
 🛡️ Certificate: 
 - Python Specialization in Cybersecurity
@@ -25,7 +25,7 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 
 🖥️ Game Jams I worked on:
 - "Łosoś 2024" (48h), Game Title: "The Library" 
-    (3D Programmer / Enviornment Designer) 
+    (3D Programmer / Environment Designer) 
 - "Global Game Jam #1 2025" (48h), Game Title: 
     "Big Friendly Bubbler 2025" (3D Programmer / Graphic Designer) 
 - "Cieszyn 2025" (72h). Game title: "Emil" (Programmer)
