@@ -14,7 +14,7 @@
 I am a Programmer / Game Developer / 3D Artist specializing in game-ready models / problem solving / quality assurance.
 
 💡 Interests:
-- Cybersecurity and it's workflow in today's world of technology
+- Cybersecurity/Database manipulation and their workflows in today's world of technology
 - Game Dev
 - 3D modeling/animation and stylized environment
 
