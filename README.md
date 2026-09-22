@@ -50,6 +50,7 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 ![SQL](https://img.shields.io/badge/SQL-purple?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-blue?style=for-the-badge)
 ![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge)
+![Java](https://img.shields.io/badge/Java-Green?style=for-the-badge)
 
 ### 🧰 Software & Tools
 ![Blender](https://img.shields.io/badge/Blender-orange?style=for-the-badge)
@@ -57,6 +58,7 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 ![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-blue?style=for-the-badge)
 ![Unreal Engine](https://img.shields.io/badge/Unreal%20Engine-darkgreen?style=for-the-badge)
 ![Jira](https://img.shields.io/badge/Jira-cyan?style=for-the-badge)
+![Diversion](https://img.shields.io/badge/Diversion-White?style=for-the-badge)
 
 ---
 
