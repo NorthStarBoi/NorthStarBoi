@@ -11,13 +11,15 @@
 
 ## 🧠 About Me
 
-I am a Programmer / Game Developer / 3D Artist specializing in game-ready models / problem solving / quality assurance.
+I am a Programmer / Game Developer / IT Technician, specializing in game-ready models/problem solving and quality assurance.
 
 💡 Interests:
+- Computer hardware assembly/ parts replacement.
 - Cybersecurity/Database manipulation and their workflows in today's world of technology
 - Game Dev
 - 3D modeling/animation and stylized environment
-
+- Video editing and art design
+  
 🛡️ Certificate: 
 - Python Specialization in Cybersecurity
 - Microsoft Data Analysis with SQL, Excel & Power BI Specialization
@@ -37,6 +39,8 @@ I am a Programmer / Game Developer / 3D Artist specializing in game-ready models
 3D Graphic Designer)
 - "Game Jam Sosnowiec 2026" (48h), Game Title: "Ratscape" 
  (3D Programmer / Characater Designer/ Animation creator)
+- "Guard Game Jam 2026" (48h), Game Title: "Vestigia"
+3D Graphic / VFX Designer / Animation producer / Programmer)
 
 ## ⚙️ Tech Stack & Tools
 
